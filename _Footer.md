@@ -1,1 +1,0 @@
-Developed by Yonier Asprilla in its entirety.
